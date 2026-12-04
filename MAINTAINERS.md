@@ -12,7 +12,6 @@ This document contains a list of maintainers in this repo. See [opensearch-proje
 | Miki Barahmand   | [AMoo-Miki](https://github.com/AMoo-Miki)             | Amazon      |
 | Lior Perry       | [YANG-DB](https://github.com/YANG-DB/)                | Amazon      |
 | Simeon Widdis    | [Swiddis](https://github.com/Swiddis)                 | Amazon      |
-| Vamsi Manohar    | [vamsimanohar](https://github.com/vamsimanohar)       | Amazon      |
 
 ## Emeritus
 
@@ -21,3 +20,4 @@ This document contains a list of maintainers in this repo. See [opensearch-proje
 | Drew Baugher     | [dbbaughe](https://github.com/dbbaughe)               | Amazon      |
 | Sean Neumann     | [seanneumann](https://github.com/seanneumann)         | Contributor      |
 | Bowen Lan        | [bowenlan-amzn](https://github.com/bowenlan-amzn)     | Amazon      |
+| Vamsi Manohar    | [vamsimanohar](https://github.com/vamsimanohar)       | Amazon      |
