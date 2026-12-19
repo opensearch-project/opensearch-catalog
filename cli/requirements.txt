@@ -1,6 +1,6 @@
 beartype==0.17.0
 black==24.3.0
-click==8.1.7
+click==8.3.3
 isort==5.13.2
 mypy-extensions==1.0.0
 ndjson==0.3.1
